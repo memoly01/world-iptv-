@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WORLD IPTV</title>
+<style>
+body{font:16px system-ui;background:#101827;color:#eef2ff;margin:0;padding:24px}
+main{max-width:850px;margin:auto}h1{margin-bottom:4px}.muted{color:#aab6ca}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+a{color:#9ed0ff}.card{background:#1c2940;padding:16px;border-radius:12px}
+input{width:100%;box-sizing:border-box;padding:12px;border-radius:8px;border:0;margin:16px 0}
+</style></head>
+<body><main>
+<h1>🌍 WORLD IPTV</h1><p class="muted">10 ülkelik test kataloğu · Açık ve yasal yayın kaynakları</p>
+<div class="card"><b>Ana liste</b><p><a href="playlists/all.m3u">Tüm ülkeler — all.m3u</a></p></div>
+<input id="q" placeholder="Ülke ara…">
+<div id="countries" class="grid"></div>
+<p class="muted">Not: Liste girdileri yayının sürekli çalıştığını veya her bölgede açıldığını garanti etmez.</p>
+<script>
+const countries=[["de","🇩🇪","Almanya"],["tr","🇹🇷","Türkiye"],["us","🇺🇸","ABD"],["gb","🇬🇧","Birleşik Krallık"],["fr","🇫🇷","Fransa"],["it","🇮🇹","İtalya"],["es","🇪🇸","İspanya"],["jp","🇯🇵","Japonya"],["br","🇧🇷","Brezilya"],["ca","🇨🇦","Kanada"]];
+function draw(){const q=document.querySelector("#q").value.toLocaleLowerCase("tr");document.querySelector("#countries").innerHTML=countries.filter(x=>x[2].toLocaleLowerCase("tr").includes(q)).map(x=>`<div class="card"><b>${x[1]} ${x[2]}</b><p><a href="playlists/${x[0]}.m3u">Ülke M3U listesini aç</a></p></div>`).join("")}
+document.querySelector("#q").addEventListener("input",draw);draw();
+</script></main></body></html>

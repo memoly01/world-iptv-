@@ -1,0 +1,52 @@
+[
+  {
+    "code": "de",
+    "name": "Germany",
+    "flag": "🇩🇪"
+  },
+  {
+    "code": "tr",
+    "name": "Türkiye",
+    "flag": "🇹🇷"
+  },
+  {
+    "code": "us",
+    "name": "United States",
+    "flag": "🇺🇸"
+  },
+  {
+    "code": "gb",
+    "name": "United Kingdom",
+    "flag": "🇬🇧"
+  },
+  {
+    "code": "fr",
+    "name": "France",
+    "flag": "🇫🇷"
+  },
+  {
+    "code": "it",
+    "name": "Italy",
+    "flag": "🇮🇹"
+  },
+  {
+    "code": "es",
+    "name": "Spain",
+    "flag": "🇪🇸"
+  },
+  {
+    "code": "jp",
+    "name": "Japan",
+    "flag": "🇯🇵"
+  },
+  {
+    "code": "br",
+    "name": "Brazil",
+    "flag": "🇧🇷"
+  },
+  {
+    "code": "ca",
+    "name": "Canada",
+    "flag": "🇨🇦"
+  }
+]
